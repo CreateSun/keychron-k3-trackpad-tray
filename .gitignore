@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# OpenSCAD temp files
+*.ast
+*.csg
+*.dxf
+*.deps
+
+# 3MF files (Bambu Studio project files)
+*.3mf
+
+# Temporary test files
+test_*
+*_temp*
+
+# Build output (STL files can be included if small enough, uncomment to exclude)
+# *.stl
+
+# Claude project files
+.claude/
